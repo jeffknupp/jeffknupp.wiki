@@ -13,6 +13,9 @@ https://support.apple.com/en-us/HT201716
 * antigen
 * vim keybindings for editing
 * cmake
+* iTerm(3)
+* Alfred (mainly for clipboard history access)
+* TeamViewer
 
 
 # Dotfiles
