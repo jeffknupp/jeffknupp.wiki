@@ -15,7 +15,7 @@ https://support.apple.com/en-us/HT201716
 
 # Dotfiles
 * .editrc
-  ```bind -v
-   bind \\t rl_complete```
+  `bind -v`
+   `bind \\t rl_complete`
 * .inputrc
   `set editing-mode vi`
