@@ -29,3 +29,6 @@ https://support.apple.com/en-us/HT201716
 # SSH
 * Create `~/.ssh/config` and add named `Host` entries with SSH config directives
 * known_hosts: In AWS (and elsewhere), IP addresses are reused and, if you previously connected via SSH and the IP points to a new machine, you'll get an error about a MITM attack. Just delete the line the error message refers to in `~/.ssh/known_hosts`
+
+# goo.gl URL Shortener
+* *Add ".info" to the end of the url to get simple analytics.*
