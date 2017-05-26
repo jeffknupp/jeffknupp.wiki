@@ -18,6 +18,25 @@ https://support.apple.com/en-us/HT201716
 * Alfred (mainly for clipboard history access)
 * TeamViewer
 
+# Homebrew packages installed
+```
+adns			docker-machine		glib			htop-osx		libksba			mercurial		pkg-config		szip
+ansible			ed			gmp			icu4c			libmagic		mpfr			protobuf		terraform
+ant			elasticsearch		gnu-indent		iftop			libpng			mysql			python			the_silver_searcher
+apache-spark		ffmpeg			gnu-sed			irssi			libressl		nettle			python3			thrift
+aspell			findutils		gnu-tar			jpeg			libssh2			node			rbenv			tmux
+autoconf		fish			gnu-which		jq			libtasn1		npth			readline		tree
+automake		fontconfig		gnupg			kops			libtiff			oniguruma		redis			vim
+binutils		freetype		gnupg@1.4		kubernetes-cli		libtool			openssl			ripgrep			watch
+bison			gawk			gnutls			lame			libunistring		openssl@1.1		ruby-build		watchman
+boost			gd			go			legit			libusb			otto			rust			wdiff
+buck			gdb			graphviz		leiningen		libvo-aacenc		p11-kit			sbt			webp
+cgdb			gdbm			grep			libassuan		libyaml			packer			screen			wget
+cloc			gettext			gzip			libevent		lzip			pandoc			sqlite			x264
+cmake			gifsicle		haproxy			libffi			macvim			pcre			srcclr			xvid
+cscope			git			hdf5			libgcrypt		maven			pcre2			sshfs			xz
+diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
+```
 
 # Dotfiles
 * .editrc
