@@ -58,7 +58,7 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 * `git checkout -` switches to the last branch you were on
 * Super usefule git aliases defined in `prezto`'s git module (too big, so expand if you dare...)
 <details>
-.zprezto/modules/git/alias.zsh
+> .zprezto/modules/git/alias.zsh
 2:# Defines Git aliases.
 30:alias g='git'
 33:alias gb='git branch'
@@ -182,6 +182,7 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 179:alias gwC='git clean -f'
 180:alias gwx='git rm -r'
 181:alias gwX='git rm -rf'
+
 </details>
 
 # goo.gl URL Shortener
