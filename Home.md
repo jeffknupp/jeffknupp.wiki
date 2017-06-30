@@ -59,6 +59,7 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 * Super usefule git aliases defined in `prezto`'s git module (too big, so expand if you dare)
 
 <details>
+
 ```
 .zprezto/modules/git/alias.zsh
 2:# Defines Git aliases.
@@ -185,7 +186,6 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 180:alias gwx='git rm -r'
 181:alias gwX='git rm -rf'
 ```
-
 </details>
 
 # goo.gl URL Shortener
