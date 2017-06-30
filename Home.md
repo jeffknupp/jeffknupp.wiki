@@ -185,6 +185,7 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 180:alias gwx='git rm -r'
 181:alias gwX='git rm -rf'
 ```
+
 </details>
 
 # goo.gl URL Shortener
