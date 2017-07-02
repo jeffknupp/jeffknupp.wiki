@@ -3,6 +3,12 @@
 ## Reindex Spotlight
 https://support.apple.com/en-us/HT201716
 
+## Restart Camera (when e.g. Photobooth says "no camera connected"
+
+1. Quit all applications that are using the camera (for example Photo Booth, Skype, Google Hangouts webpage, etc).
+1. `sudo killall VDCAssistant`
+
+
 # Tools
 * ripgrep
 * vim (macvim)
