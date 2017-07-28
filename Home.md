@@ -10,6 +10,8 @@ https://support.apple.com/en-us/HT201716
 
 
 # Tools
+* aria2 (for use of multiple simultaneous connections when downloading large files, rather than `wget`)
+    * https://github.com/aria2/aria2 
 * ripgrep
 * vim (macvim)
 * httpie
