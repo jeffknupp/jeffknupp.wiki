@@ -198,4 +198,7 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 </details>
 
 # goo.gl URL Shortener
-* **Add ".info" to the end of the url to get simple analytics.**
+* *Add ".info" to the end of the url to get simple analytics.*
+
+# GitHub
+* Can add collapsible "details" pane for things like log output or stack traces (so they don't take up the entire comment or PR) using `<details>...</details>`
