@@ -21,6 +21,9 @@
 * jupyter (nee IPython) mostly for the better console (not the notebooks)
 * PyCharm with vim keybindings (best vim emulation in any IDE I've seen. Only reason it's at all usable for me)
 * Postgres.App (for easier postgres management on macOS
+* `strace`
+* `dmesg`
+* `awk`, `sed`, `cut`, `uniq`, `tr`, `fmt`, `head`, `tail`, etc... i.e. [GNU coreutils](https//www.gnu.org/software/coreutils/)
 
 # Homebrew packages installed
 ```
