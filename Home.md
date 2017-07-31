@@ -17,6 +17,10 @@
 * `iftop` (gives about the only understandable format about how fast/much data is being sent to/from a connection I've found)
 * TeamViewer
 * [sandman](https://github.com/jeffknupp/sandman)/[sandman2](https://github.com/jeffknupp/sandman2)
+* gdb
+* jupyter (nee IPython) mostly for the better console (not the notebooks)
+* PyCharm with vim keybindings (best vim emulation in any IDE I've seen. Only reason it's at all usable for me)
+* Postgres.App (for easier postgres management on macOS
 
 # Homebrew packages installed
 ```
