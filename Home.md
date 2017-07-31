@@ -24,6 +24,7 @@ https://support.apple.com/en-us/HT201716
 * iTerm(3)
 * `hr` (python tool): allows you to add the equivalent of an `<hr/>` tag on your shell, which is useful for visually dividing the output of commands repeated over and over
 * Alfred (mainly for clipboard history access)
+* `iftop` (gives about the only understandable format about how fast/much data is being sent to/from a connection I've found)
 * TeamViewer
 
 # Homebrew packages installed
