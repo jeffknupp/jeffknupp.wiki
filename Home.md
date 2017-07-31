@@ -16,6 +16,7 @@
 * Alfred (mainly for clipboard history access)
 * `iftop` (gives about the only understandable format about how fast/much data is being sent to/from a connection I've found)
 * TeamViewer
+* [sandman](https://github.com/jeffknupp/sandman)/[sandman2](https://github.com/jeffknupp/sandman2)
 
 # Homebrew packages installed
 ```
