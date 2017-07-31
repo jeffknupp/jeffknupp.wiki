@@ -1,13 +1,3 @@
-# macOS
-
-## Reindex Spotlight
-https://support.apple.com/en-us/HT201716
-
-## Restart Camera (when e.g. Photobooth says "no camera connected"
-
-1. Quit all applications that are using the camera (for example Photo Booth, Skype, Google Hangouts webpage, etc).
-1. `sudo killall VDCAssistant`
-
 
 # Tools
 * aria2 (for use of multiple simultaneous connections when downloading large files, rather than `wget`)
@@ -202,3 +192,13 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 
 # GitHub
 * Can add collapsible "details" pane for things like log output or stack traces (so they don't take up the entire comment or PR) using `<details>...</details>`
+
+# macOS
+
+## Reindex Spotlight (when new things not showing up)
+https://support.apple.com/en-us/HT201716
+
+## Restart Camera (when e.g. Photobooth says "no camera connected"
+
+1. Quit all applications that are using the camera (for example Photo Booth, Skype, Google Hangouts webpage, etc).
+1. `sudo killall VDCAssistant`
