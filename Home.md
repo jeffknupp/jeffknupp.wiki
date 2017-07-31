@@ -42,7 +42,7 @@ cscope			git			hdf5			libgcrypt		maven			pcre2			sshfs			xz
 diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 ```
 
-# Dotfiles
+# [Dotfiles](https://github.com/jeffknupp/dotfiles) 
 * .editrc
   `bind -v`
    `bind \\t rl_complete`
