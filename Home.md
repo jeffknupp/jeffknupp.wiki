@@ -201,6 +201,10 @@ diffutils		git-flow		hr			libgpg-error		mdbtools		pinentry		swagger-codegen		zsh
 # GitHub
 * Can add collapsible "details" pane for things like log output or stack traces (so they don't take up the entire comment or PR) using `<details>...</details>`
 
+# Vim
+
+* Create a series of increasing numbers: http://vim.wikia.com/wiki/Making_a_list_of_numbers
+
 # macOS
 
 ## Reindex Spotlight (when new things not showing up)
